@@ -19,7 +19,7 @@ export const options = {
   thresholds: { http_req_failed: ["rate<0.02"], "http_req_duration{name:create}": ["p(95)<1500"] },
 };
 
-export default function () {
+export default function contribute() {
   const key = uuidv4();
   const body = JSON.stringify({ username: CREATOR, amountPaise: 2000, supporterName: "Load Test", message: "", isAnonymous: false, idempotencyKey: key });
   const params = { headers: { "Content-Type": "application/json", Origin: BASE_URL }, tags: { name: "create" } };

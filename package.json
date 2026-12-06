@@ -39,13 +39,14 @@
     "@types/qrcode": "^1.5.6",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10",
     "eslint-config-next": "16.5.0",
     "tailwindcss": "4.3.3",
     "typescript": "^5",
     "vitest": "^5.1.2"
   },
-  "description": "Buy Me a Tofu \u2014 a free, open-source, India-first creator support platform (UPI via Razorpay or direct UPI).",
+  "description": "Buy Me a Tofu — a free, open-source, India-first creator support platform (UPI via Razorpay or direct UPI).",
   "license": "MIT",
   "engines": {
     "node": ">=20.9"

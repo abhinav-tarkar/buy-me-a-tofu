@@ -38,7 +38,7 @@ export const options = {
   discardResponseBodies: true,
 };
 
-export default function () {
+export default function browse() {
   group("homepage", () => {
     const r = http.get(`${BASE_URL}/`, { tags: { page: "home" } });
     errors.add(!check(r, { "home 200": (res) => res.status === 200 }));
