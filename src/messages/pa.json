@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "home": "ਹੋਮ",
+    "explore": "ਕ੍ਰਿਏਟਰ ਲੱਭੋ",
+    "dashboard": "ਡੈਸ਼ਬੋਰਡ",
+    "login": "ਲੌਗ ਇਨ",
+    "signup": "ਸਾਈਨ ਅੱਪ",
+    "logout": "ਲੌਗ ਆਊਟ",
+    "startCreating": "ਸਹਿਯੋਗ ਲੈਣਾ ਸ਼ੁਰੂ ਕਰੋ",
+    "skipToContent": "ਮੁੱਖ ਸਮੱਗਰੀ 'ਤੇ ਜਾਓ"
+  },
+  "theme": {
+    "label": "ਥੀਮ",
+    "light": "ਲਾਈਟ",
+    "dark": "ਡਾਰਕ",
+    "system": "ਸਿਸਟਮ"
+  },
+  "language": {
+    "label": "ਭਾਸ਼ਾ"
+  },
+  "home": {
+    "heroTitle": "ਜਦੋਂ ਅਸੀਂ ਇੱਕ-ਦੂਜੇ ਦਾ ਸਾਥ ਦਿੰਦੇ ਹਾਂ, ਤਾਂ ਚੰਗੀਆਂ ਚੀਜ਼ਾਂ ਹੁੰਦੀਆਂ ਹਨ।",
+    "heroSubtitle": "ਕਿਸੇ ਨੂੰ ਇੱਕ ਟੋਫੂ ਖਰੀਦ ਕੇ ਦਿਓ ਅਤੇ ਆਜ਼ਾਦ ਕ੍ਰਿਏਟਰਾਂ ਨੂੰ ਉਹ ਕੰਮ ਜਾਰੀ ਰੱਖਣ ਵਿੱਚ ਮਦਦ ਕਰੋ ਜੋ ਉਹਨਾਂ ਨੂੰ ਪਸੰਦ ਹੈ।",
+    "ctaPrimary": "ਸਹਿਯੋਗ ਲੈਣਾ ਸ਼ੁਰੂ ਕਰੋ",
+    "ctaSecondary": "ਕ੍ਰਿਏਟਰ ਲੱਭੋ",
+    "howTitle": "ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ",
+    "featuresTitle": "ਲੋੜ ਦੀ ਹਰ ਚੀਜ਼, ਫ਼ਾਲਤੂ ਕੁਝ ਨਹੀਂ",
+    "upiTitle": "UPI ਸਹਿਯੋਗ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ",
+    "faqTitle": "ਅਕਸਰ ਪੁੱਛੇ ਜਾਂਦੇ ਸਵਾਲ"
+  },
+  "support": {
+    "title": "{name} ਨੂੰ ਇੱਕ ਟੋਫੂ ਖਰੀਦ ਕੇ ਦਿਓ",
+    "amount": "ਰਕਮ ਚੁਣੋ",
+    "customAmount": "ਹੋਰ ਰਕਮ (₹)",
+    "yourName": "ਤੁਹਾਡਾ ਨਾਮ",
+    "message": "ਸੁਨੇਹਾ",
+    "anonymous": "ਗੁਮਨਾਮ ਤੌਰ 'ਤੇ ਸਹਿਯੋਗ ਕਰੋ",
+    "payButton": "{amount} ਨਾਲ ਸਹਿਯੋਗ ਕਰੋ",
+    "processing": "ਪ੍ਰੋਸੈਸ ਹੋ ਰਿਹਾ ਹੈ…",
+    "secureNote": "ਸੁਰੱਖਿਅਤ ਭੁਗਤਾਨ। ਅਸੀਂ ਕਦੇ ਵੀ ਤੁਹਾਡਾ UPI PIN ਜਾਂ ਕਾਰਡ ਵੇਰਵੇ ਨਹੀਂ ਦੇਖਦੇ।",
+    "cancelled": "ਭੁਗਤਾਨ ਰੱਦ ਹੋ ਗਿਆ। ਤੁਹਾਡੇ ਤੋਂ ਕੋਈ ਰਕਮ ਨਹੀਂ ਲਈ ਗਈ।",
+    "upiTitle": "ਕਿਸੇ ਵੀ UPI ਐਪ ਨਾਲ ਭੁਗਤਾਨ ਕਰੋ",
+    "upiOpenApp": "UPI ਐਪ ਖੋਲ੍ਹੋ",
+    "upiPaid": "ਮੈਂ ਭੁਗਤਾਨ ਕਰ ਦਿੱਤਾ ਹੈ"
+  },
+  "receipt": {
+    "thankYouTitle": "ਟੋਫੂ ਲਈ ਧੰਨਵਾਦ!",
+    "thankYouBody": "ਤੁਹਾਡਾ ਸਹਿਯੋਗ ਬਹੁਤ ਮਾਇਨੇ ਰੱਖਦਾ ਹੈ।",
+    "pendingTitle": "ਤੁਹਾਡੇ ਭੁਗਤਾਨ ਦੀ ਪੁਸ਼ਟੀ ਹੋ ਰਹੀ ਹੈ…",
+    "failedTitle": "ਭੁਗਤਾਨ ਪੂਰਾ ਨਹੀਂ ਹੋਇਆ",
+    "reference": "ਲੈਣ-ਦੇਣ ਦਾ ਹਵਾਲਾ",
+    "amount": "ਰਕਮ",
+    "print": "ਪ੍ਰਿੰਟ ਕਰੋ ਜਾਂ PDF ਵਜੋਂ ਸੇਵ ਕਰੋ",
+    "statuses": {
+      "pending": "ਬਕਾਇਆ",
+      "successful": "ਸਫਲ",
+      "failed": "ਅਸਫਲ",
+      "refunded": "ਰਿਫੰਡ ਕੀਤਾ ਗਿਆ"
+    }
+  },
+  "auth": {
+    "loginTitle": "ਮੁੜ ਜੀ ਆਇਆਂ ਨੂੰ",
+    "signupTitle": "ਆਪਣਾ ਖਾਤਾ ਬਣਾਓ",
+    "email": "ਈਮੇਲ",
+    "password": "ਪਾਸਵਰਡ",
+    "loginButton": "ਲੌਗ ਇਨ ਕਰੋ",
+    "signupButton": "ਖਾਤਾ ਬਣਾਓ",
+    "forgot": "ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ?",
+    "google": "Google ਨਾਲ ਜਾਰੀ ਰੱਖੋ"
+  },
+  "profile": {
+    "about": "ਜਾਣ-ਪਛਾਣ",
+    "recentSupport": "ਹਾਲੀਆ ਸਹਿਯੋਗ",
+    "share": "ਇਹ ਪੰਨਾ ਸਾਂਝਾ ਕਰੋ",
+    "translate": "ਅਨੁਵਾਦ ਕਰੋ",
+    "showOriginal": "ਮੂਲ ਦਿਖਾਓ"
+  },
+  "explore": {
+    "title": "ਕ੍ਰਿਏਟਰ ਲੱਭੋ",
+    "searchPlaceholder": "ਨਾਮ ਜਾਂ ਯੂਜ਼ਰਨੇਮ ਨਾਲ ਖੋਜੋ"
+  },
+  "common": {
+    "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…",
+    "save": "ਸੇਵ ਕਰੋ",
+    "cancel": "ਰੱਦ ਕਰੋ",
+    "copy": "ਕਾਪੀ ਕਰੋ",
+    "copied": "ਕਾਪੀ ਹੋ ਗਿਆ!"
+  },
+  "footer": {
+    "privacy": "ਪਰਦੇਦਾਰੀ ਨੀਤੀ",
+    "terms": "ਸ਼ਰਤਾਂ",
+    "contact": "ਸੰਪਰਕ"
+  },
+  "errors": {
+    "notFoundTitle": "ਸਾਨੂੰ ਉਹ ਟੋਫੂ ਨਹੀਂ ਮਿਲਿਆ"
+  }
+}

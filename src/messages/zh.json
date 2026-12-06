@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "home": "首页",
+    "explore": "探索创作者",
+    "dashboard": "控制台",
+    "login": "登录",
+    "signup": "注册",
+    "logout": "退出登录",
+    "startCreating": "开始接受支持",
+    "skipToContent": "跳到正文"
+  },
+  "theme": {
+    "label": "主题",
+    "light": "浅色",
+    "dark": "深色",
+    "system": "跟随系统"
+  },
+  "language": {
+    "label": "语言"
+  },
+  "home": {
+    "heroTitle": "当我们彼此支持，美好的事情就会发生。",
+    "heroSubtitle": "请人吃一块豆腐，帮助独立创作者继续做他们热爱的事。",
+    "ctaPrimary": "开始接受支持",
+    "ctaSecondary": "探索创作者",
+    "howTitle": "如何运作",
+    "featuresTitle": "你需要的都有，多余的一概没有",
+    "upiTitle": "UPI 支持如何运作",
+    "faqTitle": "常见问题"
+  },
+  "support": {
+    "title": "请 {name} 吃一块豆腐",
+    "amount": "选择金额",
+    "customAmount": "其他金额（₹）",
+    "yourName": "你的名字",
+    "message": "留言",
+    "anonymous": "匿名支持",
+    "payButton": "支持 {amount}",
+    "processing": "处理中…",
+    "secureNote": "安全支付。我们绝不会看到你的 UPI PIN 或银行卡信息。",
+    "cancelled": "支付已取消，未产生任何扣款。",
+    "upiTitle": "使用任意 UPI 应用支付",
+    "upiOpenApp": "打开 UPI 应用",
+    "upiPaid": "我已付款"
+  },
+  "receipt": {
+    "thankYouTitle": "谢谢你的豆腐！",
+    "thankYouBody": "你的支持意义重大。",
+    "pendingTitle": "正在确认你的付款…",
+    "failedTitle": "支付未完成",
+    "reference": "交易参考号",
+    "amount": "金额",
+    "print": "打印或另存为 PDF",
+    "statuses": {
+      "pending": "待处理",
+      "successful": "成功",
+      "failed": "失败",
+      "refunded": "已退款"
+    }
+  },
+  "auth": {
+    "loginTitle": "欢迎回来",
+    "signupTitle": "创建账户",
+    "email": "电子邮箱",
+    "password": "密码",
+    "loginButton": "登录",
+    "signupButton": "创建账户",
+    "forgot": "忘记密码？",
+    "google": "使用 Google 继续"
+  },
+  "profile": {
+    "about": "简介",
+    "recentSupport": "最近的支持",
+    "share": "分享此页面",
+    "translate": "翻译",
+    "showOriginal": "显示原文"
+  },
+  "explore": {
+    "title": "探索创作者",
+    "searchPlaceholder": "按名称或用户名搜索"
+  },
+  "common": {
+    "loading": "加载中…",
+    "save": "保存",
+    "cancel": "取消",
+    "copy": "复制",
+    "copied": "已复制！"
+  },
+  "footer": {
+    "privacy": "隐私政策",
+    "terms": "条款",
+    "contact": "联系我们"
+  },
+  "errors": {
+    "notFoundTitle": "找不到这块豆腐"
+  }
+}

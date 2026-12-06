@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "explore": "Explorar creadores",
+    "dashboard": "Panel",
+    "login": "Iniciar sesión",
+    "signup": "Registrarse",
+    "logout": "Cerrar sesión",
+    "startCreating": "Empieza a recibir apoyo",
+    "skipToContent": "Saltar al contenido"
+  },
+  "theme": {
+    "label": "Tema",
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema"
+  },
+  "language": {
+    "label": "Idioma"
+  },
+  "home": {
+    "heroTitle": "Cosas buenas pasan cuando nos apoyamos unos a otros.",
+    "heroSubtitle": "Invita un tofu a alguien y ayuda a los creadores independientes a seguir haciendo lo que aman.",
+    "ctaPrimary": "Empieza a recibir apoyo",
+    "ctaSecondary": "Explorar creadores",
+    "howTitle": "Cómo funciona",
+    "featuresTitle": "Todo lo que necesitas, nada que no",
+    "upiTitle": "Cómo funciona el apoyo con UPI",
+    "faqTitle": "Preguntas frecuentes"
+  },
+  "support": {
+    "title": "Invita un tofu a {name}",
+    "amount": "Elige una cantidad",
+    "customAmount": "Otra cantidad (₹)",
+    "yourName": "Tu nombre",
+    "message": "Mensaje",
+    "anonymous": "Apoyar de forma anónima",
+    "payButton": "Apoyar con {amount}",
+    "processing": "Procesando…",
+    "secureNote": "Pago seguro. Nunca vemos tu PIN de UPI ni los datos de tu tarjeta.",
+    "cancelled": "Pago cancelado. No se te ha cobrado nada.",
+    "upiTitle": "Paga con cualquier app de UPI",
+    "upiOpenApp": "Abrir app de UPI",
+    "upiPaid": "Ya he pagado"
+  },
+  "receipt": {
+    "thankYouTitle": "¡Gracias por el tofu!",
+    "thankYouBody": "Tu apoyo significa mucho.",
+    "pendingTitle": "Confirmando tu pago…",
+    "failedTitle": "Pago no completado",
+    "reference": "Referencia de la transacción",
+    "amount": "Importe",
+    "print": "Imprimir o guardar como PDF",
+    "statuses": {
+      "pending": "Pendiente",
+      "successful": "Completado",
+      "failed": "Fallido",
+      "refunded": "Reembolsado"
+    }
+  },
+  "auth": {
+    "loginTitle": "Hola de nuevo",
+    "signupTitle": "Crea tu cuenta",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "loginButton": "Iniciar sesión",
+    "signupButton": "Crear cuenta",
+    "forgot": "¿Olvidaste tu contraseña?",
+    "google": "Continuar con Google"
+  },
+  "profile": {
+    "about": "Acerca de",
+    "recentSupport": "Apoyo reciente",
+    "share": "Comparte esta página",
+    "translate": "Traducir",
+    "showOriginal": "Ver original"
+  },
+  "explore": {
+    "title": "Explorar creadores",
+    "searchPlaceholder": "Busca por nombre o usuario"
+  },
+  "common": {
+    "loading": "Cargando…",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "copy": "Copiar",
+    "copied": "¡Copiado!"
+  },
+  "footer": {
+    "privacy": "Política de privacidad",
+    "terms": "Términos",
+    "contact": "Contacto"
+  },
+  "errors": {
+    "notFoundTitle": "No encontramos ese tofu"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "explore": "استكشف المبدعين",
+    "dashboard": "لوحة التحكم",
+    "login": "تسجيل الدخول",
+    "signup": "إنشاء حساب",
+    "logout": "تسجيل الخروج",
+    "startCreating": "ابدأ في تلقي الدعم",
+    "skipToContent": "انتقل إلى المحتوى"
+  },
+  "theme": {
+    "label": "المظهر",
+    "light": "فاتح",
+    "dark": "داكن",
+    "system": "النظام"
+  },
+  "language": {
+    "label": "اللغة"
+  },
+  "home": {
+    "heroTitle": "تحدث أشياء جميلة عندما ندعم بعضنا بعضًا.",
+    "heroSubtitle": "اشترِ لأحدهم قطعة توفو وساعد المبدعين المستقلين على مواصلة ما يحبون.",
+    "ctaPrimary": "ابدأ في تلقي الدعم",
+    "ctaSecondary": "استكشف المبدعين",
+    "howTitle": "كيف يعمل",
+    "featuresTitle": "كل ما تحتاجه، ولا شيء زائد",
+    "upiTitle": "كيف يعمل الدعم عبر UPI",
+    "faqTitle": "الأسئلة الشائعة"
+  },
+  "support": {
+    "title": "اشترِ قطعة توفو لـ {name}",
+    "amount": "اختر المبلغ",
+    "customAmount": "مبلغ آخر (₹)",
+    "yourName": "اسمك",
+    "message": "رسالة",
+    "anonymous": "ادعم دون ذكر اسمك",
+    "payButton": "ادعم بمبلغ {amount}",
+    "processing": "جارٍ المعالجة…",
+    "secureNote": "دفع آمن. لا نرى أبدًا رقم PIN الخاص بـ UPI أو بيانات بطاقتك.",
+    "cancelled": "أُلغيت عملية الدفع. لم يُخصم منك أي مبلغ.",
+    "upiTitle": "ادفع بأي تطبيق UPI",
+    "upiOpenApp": "افتح تطبيق UPI",
+    "upiPaid": "لقد دفعت"
+  },
+  "receipt": {
+    "thankYouTitle": "شكرًا على التوفو!",
+    "thankYouBody": "دعمك يعني الكثير.",
+    "pendingTitle": "جارٍ تأكيد الدفع…",
+    "failedTitle": "لم تكتمل عملية الدفع",
+    "reference": "مرجع المعاملة",
+    "amount": "المبلغ",
+    "print": "اطبع أو احفظ بصيغة PDF",
+    "statuses": {
+      "pending": "قيد الانتظار",
+      "successful": "ناجح",
+      "failed": "فشل",
+      "refunded": "تم الاسترداد"
+    }
+  },
+  "auth": {
+    "loginTitle": "مرحبًا بعودتك",
+    "signupTitle": "أنشئ حسابك",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "loginButton": "تسجيل الدخول",
+    "signupButton": "إنشاء الحساب",
+    "forgot": "هل نسيت كلمة المرور؟",
+    "google": "المتابعة باستخدام Google"
+  },
+  "profile": {
+    "about": "نبذة",
+    "recentSupport": "الدعم الأخير",
+    "share": "شارك هذه الصفحة",
+    "translate": "ترجمة",
+    "showOriginal": "عرض النص الأصلي"
+  },
+  "explore": {
+    "title": "استكشف المبدعين",
+    "searchPlaceholder": "ابحث بالاسم أو اسم المستخدم"
+  },
+  "common": {
+    "loading": "جارٍ التحميل…",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "copy": "نسخ",
+    "copied": "تم النسخ!"
+  },
+  "footer": {
+    "privacy": "سياسة الخصوصية",
+    "terms": "الشروط",
+    "contact": "اتصل بنا"
+  },
+  "errors": {
+    "notFoundTitle": "لم نعثر على هذا التوفو"
+  }
+}

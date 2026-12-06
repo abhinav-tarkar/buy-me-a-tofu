@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "home": "होम",
+    "explore": "क्रिएटर्स खोजें",
+    "dashboard": "डैशबोर्ड",
+    "login": "लॉग इन",
+    "signup": "साइन अप",
+    "logout": "लॉग आउट",
+    "startCreating": "सहयोग पाना शुरू करें",
+    "skipToContent": "सामग्री पर जाएँ"
+  },
+  "theme": {
+    "label": "थीम",
+    "light": "लाइट",
+    "dark": "डार्क",
+    "system": "सिस्टम"
+  },
+  "language": {
+    "label": "भाषा"
+  },
+  "home": {
+    "heroTitle": "जब हम एक-दूसरे का साथ देते हैं, तो अच्छी चीज़ें होती हैं।",
+    "heroSubtitle": "किसी को एक टोफू खिलाएँ और स्वतंत्र क्रिएटर्स को वह करते रहने में मदद करें जो उन्हें पसंद है।",
+    "ctaPrimary": "सहयोग पाना शुरू करें",
+    "ctaSecondary": "क्रिएटर्स खोजें",
+    "howTitle": "यह कैसे काम करता है",
+    "featuresTitle": "ज़रूरत की हर चीज़, फालतू कुछ नहीं",
+    "upiTitle": "UPI से सहयोग कैसे काम करता है",
+    "faqTitle": "अक्सर पूछे जाने वाले सवाल"
+  },
+  "support": {
+    "title": "{name} को एक टोफू खिलाएँ",
+    "amount": "राशि चुनें",
+    "customAmount": "अन्य राशि (₹)",
+    "yourName": "आपका नाम",
+    "message": "संदेश",
+    "anonymous": "गुमनाम रूप से सहयोग करें",
+    "payButton": "{amount} से सहयोग करें",
+    "processing": "प्रोसेस हो रहा है…",
+    "secureNote": "सुरक्षित भुगतान। हम आपका UPI PIN या कार्ड विवरण कभी नहीं देखते।",
+    "cancelled": "भुगतान रद्द हुआ। आपसे कोई शुल्क नहीं लिया गया।",
+    "upiTitle": "किसी भी UPI ऐप से भुगतान करें",
+    "upiOpenApp": "UPI ऐप खोलें",
+    "upiPaid": "मैंने भुगतान कर दिया"
+  },
+  "receipt": {
+    "thankYouTitle": "टोफू के लिए धन्यवाद!",
+    "thankYouBody": "आपका सहयोग बहुत मायने रखता है।",
+    "pendingTitle": "आपके भुगतान की पुष्टि हो रही है…",
+    "failedTitle": "भुगतान पूरा नहीं हुआ",
+    "reference": "लेन-देन संदर्भ",
+    "amount": "राशि",
+    "print": "प्रिंट करें या PDF के रूप में सहेजें",
+    "statuses": {
+      "pending": "लंबित",
+      "successful": "सफल",
+      "failed": "विफल",
+      "refunded": "रिफ़ंड किया गया"
+    }
+  },
+  "auth": {
+    "loginTitle": "फिर से स्वागत है",
+    "signupTitle": "अपना खाता बनाएँ",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "loginButton": "लॉग इन करें",
+    "signupButton": "खाता बनाएँ",
+    "forgot": "पासवर्ड भूल गए?",
+    "google": "Google के साथ जारी रखें"
+  },
+  "profile": {
+    "about": "परिचय",
+    "recentSupport": "हाल का सहयोग",
+    "share": "यह पेज शेयर करें",
+    "translate": "अनुवाद करें",
+    "showOriginal": "मूल दिखाएँ"
+  },
+  "explore": {
+    "title": "क्रिएटर्स खोजें",
+    "searchPlaceholder": "नाम या यूज़रनेम से खोजें"
+  },
+  "common": {
+    "loading": "लोड हो रहा है…",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "copy": "कॉपी करें",
+    "copied": "कॉपी हो गया!"
+  },
+  "footer": {
+    "privacy": "गोपनीयता नीति",
+    "terms": "शर्तें",
+    "contact": "संपर्क"
+  },
+  "errors": {
+    "notFoundTitle": "हमें वह टोफू नहीं मिला"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "explore": "クリエイターを探す",
+    "dashboard": "ダッシュボード",
+    "login": "ログイン",
+    "signup": "新規登録",
+    "logout": "ログアウト",
+    "startCreating": "支援を受け取り始める",
+    "skipToContent": "本文へスキップ"
+  },
+  "theme": {
+    "label": "テーマ",
+    "light": "ライト",
+    "dark": "ダーク",
+    "system": "システム"
+  },
+  "language": {
+    "label": "言語"
+  },
+  "home": {
+    "heroTitle": "支え合うとき、良いことが起こる。",
+    "heroSubtitle": "誰かに豆腐をごちそうして、インディペンデントなクリエイターが好きなことを続けられるよう応援しましょう。",
+    "ctaPrimary": "支援を受け取り始める",
+    "ctaSecondary": "クリエイターを探す",
+    "howTitle": "使い方",
+    "featuresTitle": "必要なものはすべて、不要なものは何もない",
+    "upiTitle": "UPIでの支援のしくみ",
+    "faqTitle": "よくある質問"
+  },
+  "support": {
+    "title": "{name}さんに豆腐をごちそうする",
+    "amount": "金額を選択",
+    "customAmount": "その他の金額（₹）",
+    "yourName": "お名前",
+    "message": "メッセージ",
+    "anonymous": "匿名で支援する",
+    "payButton": "{amount}で支援する",
+    "processing": "処理中…",
+    "secureNote": "安全な決済です。UPIのPINやカード情報を私たちが見ることはありません。",
+    "cancelled": "支払いがキャンセルされました。請求は発生していません。",
+    "upiTitle": "お好きなUPIアプリで支払う",
+    "upiOpenApp": "UPIアプリを開く",
+    "upiPaid": "支払いました"
+  },
+  "receipt": {
+    "thankYouTitle": "豆腐をありがとう！",
+    "thankYouBody": "あなたの支援は大きな力になります。",
+    "pendingTitle": "お支払いを確認しています…",
+    "failedTitle": "支払いが完了しませんでした",
+    "reference": "取引参照番号",
+    "amount": "金額",
+    "print": "印刷またはPDFとして保存",
+    "statuses": {
+      "pending": "保留中",
+      "successful": "成功",
+      "failed": "失敗",
+      "refunded": "返金済み"
+    }
+  },
+  "auth": {
+    "loginTitle": "おかえりなさい",
+    "signupTitle": "アカウントを作成",
+    "email": "メールアドレス",
+    "password": "パスワード",
+    "loginButton": "ログイン",
+    "signupButton": "アカウントを作成",
+    "forgot": "パスワードをお忘れですか？",
+    "google": "Googleで続ける"
+  },
+  "profile": {
+    "about": "自己紹介",
+    "recentSupport": "最近の支援",
+    "share": "このページを共有",
+    "translate": "翻訳",
+    "showOriginal": "原文を表示"
+  },
+  "explore": {
+    "title": "クリエイターを探す",
+    "searchPlaceholder": "名前またはユーザー名で検索"
+  },
+  "common": {
+    "loading": "読み込み中…",
+    "save": "保存",
+    "cancel": "キャンセル",
+    "copy": "コピー",
+    "copied": "コピーしました！"
+  },
+  "footer": {
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "contact": "お問い合わせ"
+  },
+  "errors": {
+    "notFoundTitle": "その豆腐は見つかりませんでした"
+  }
+}

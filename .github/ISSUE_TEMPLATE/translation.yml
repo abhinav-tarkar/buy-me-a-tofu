@@ -1,0 +1,12 @@
+name: Translation improvement
+description: Fix or add translations
+labels: [i18n, good first issue]
+body:
+  - type: input
+    id: lang
+    attributes: { label: Language, placeholder: "Tamil (ta)" }
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes: { label: Which strings, and the corrected text? }
+    validations: { required: true }

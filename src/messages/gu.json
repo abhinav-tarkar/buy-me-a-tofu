@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "home": "હોમ",
+    "explore": "ક્રિએટર્સ શોધો",
+    "dashboard": "ડેશબોર્ડ",
+    "login": "લૉગ ઇન",
+    "signup": "સાઇન અપ",
+    "logout": "લૉગ આઉટ",
+    "startCreating": "સપોર્ટ મેળવવાનું શરૂ કરો",
+    "skipToContent": "મુખ્ય સામગ્રી પર જાઓ"
+  },
+  "theme": {
+    "label": "થીમ",
+    "light": "લાઇટ",
+    "dark": "ડાર્ક",
+    "system": "સિસ્ટમ"
+  },
+  "language": {
+    "label": "ભાષા"
+  },
+  "home": {
+    "heroTitle": "જ્યારે આપણે એકબીજાને સાથ આપીએ છીએ, ત્યારે સારી વસ્તુઓ થાય છે.",
+    "heroSubtitle": "કોઈને એક ટોફુ અપાવો અને સ્વતંત્ર ક્રિએટર્સને તેમને ગમતું કામ ચાલુ રાખવામાં મદદ કરો.",
+    "ctaPrimary": "સપોર્ટ મેળવવાનું શરૂ કરો",
+    "ctaSecondary": "ક્રિએટર્સ શોધો",
+    "howTitle": "આ કેવી રીતે કામ કરે છે",
+    "featuresTitle": "જરૂરી બધું, બિનજરૂરી કંઈ નહીં",
+    "upiTitle": "UPI સપોર્ટ કેવી રીતે કામ કરે છે",
+    "faqTitle": "વારંવાર પૂછાતા પ્રશ્નો"
+  },
+  "support": {
+    "title": "{name}ને એક ટોફુ અપાવો",
+    "amount": "રકમ પસંદ કરો",
+    "customAmount": "અન્ય રકમ (₹)",
+    "yourName": "તમારું નામ",
+    "message": "સંદેશ",
+    "anonymous": "અનામી રીતે સપોર્ટ કરો",
+    "payButton": "{amount} સાથે સપોર્ટ કરો",
+    "processing": "પ્રક્રિયા ચાલુ છે…",
+    "secureNote": "સુરક્ષિત ચુકવણી. અમે ક્યારેય તમારો UPI PIN કે કાર્ડની વિગતો જોતા નથી.",
+    "cancelled": "ચુકવણી રદ થઈ. તમારી પાસેથી કોઈ રકમ લેવાઈ નથી.",
+    "upiTitle": "કોઈપણ UPI એપથી ચુકવણી કરો",
+    "upiOpenApp": "UPI એપ ખોલો",
+    "upiPaid": "મેં ચુકવણી કરી દીધી છે"
+  },
+  "receipt": {
+    "thankYouTitle": "ટોફુ માટે આભાર!",
+    "thankYouBody": "તમારો સપોર્ટ ખૂબ મહત્વનો છે.",
+    "pendingTitle": "તમારી ચુકવણીની પુષ્ટિ થઈ રહી છે…",
+    "failedTitle": "ચુકવણી પૂર્ણ થઈ નથી",
+    "reference": "વ્યવહાર સંદર્ભ",
+    "amount": "રકમ",
+    "print": "પ્રિન્ટ કરો અથવા PDF તરીકે સાચવો",
+    "statuses": {
+      "pending": "બાકી",
+      "successful": "સફળ",
+      "failed": "નિષ્ફળ",
+      "refunded": "રિફંડ થયું"
+    }
+  },
+  "auth": {
+    "loginTitle": "ફરી સ્વાગત છે",
+    "signupTitle": "તમારું એકાઉન્ટ બનાવો",
+    "email": "ઇમેઇલ",
+    "password": "પાસવર્ડ",
+    "loginButton": "લૉગ ઇન કરો",
+    "signupButton": "એકાઉન્ટ બનાવો",
+    "forgot": "પાસવર્ડ ભૂલી ગયા?",
+    "google": "Google સાથે ચાલુ રાખો"
+  },
+  "profile": {
+    "about": "પરિચય",
+    "recentSupport": "તાજેતરનો સપોર્ટ",
+    "share": "આ પેજ શેર કરો",
+    "translate": "અનુવાદ કરો",
+    "showOriginal": "મૂળ બતાવો"
+  },
+  "explore": {
+    "title": "ક્રિએટર્સ શોધો",
+    "searchPlaceholder": "નામ અથવા યુઝરનેમથી શોધો"
+  },
+  "common": {
+    "loading": "લોડ થઈ રહ્યું છે…",
+    "save": "સાચવો",
+    "cancel": "રદ કરો",
+    "copy": "કૉપિ કરો",
+    "copied": "કૉપિ થયું!"
+  },
+  "footer": {
+    "privacy": "ગોપનીયતા નીતિ",
+    "terms": "શરતો",
+    "contact": "સંપર્ક"
+  },
+  "errors": {
+    "notFoundTitle": "અમને તે ટોફુ મળ્યું નહીં"
+  }
+}

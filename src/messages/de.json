@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "explore": "Creator entdecken",
+    "dashboard": "Dashboard",
+    "login": "Anmelden",
+    "signup": "Registrieren",
+    "logout": "Abmelden",
+    "startCreating": "Unterstützung erhalten",
+    "skipToContent": "Zum Inhalt springen"
+  },
+  "theme": {
+    "label": "Design",
+    "light": "Hell",
+    "dark": "Dunkel",
+    "system": "System"
+  },
+  "language": {
+    "label": "Sprache"
+  },
+  "home": {
+    "heroTitle": "Gutes entsteht, wenn wir einander unterstützen.",
+    "heroSubtitle": "Spendiere jemandem einen Tofu und hilf unabhängigen Creatorn, weiter das zu tun, was sie lieben.",
+    "ctaPrimary": "Unterstützung erhalten",
+    "ctaSecondary": "Creator entdecken",
+    "howTitle": "So funktioniert's",
+    "featuresTitle": "Alles, was du brauchst – nichts, was du nicht brauchst",
+    "upiTitle": "So funktioniert Unterstützung per UPI",
+    "faqTitle": "Häufige Fragen"
+  },
+  "support": {
+    "title": "Spendiere {name} einen Tofu",
+    "amount": "Betrag wählen",
+    "customAmount": "Anderer Betrag (₹)",
+    "yourName": "Dein Name",
+    "message": "Nachricht",
+    "anonymous": "Anonym unterstützen",
+    "payButton": "Mit {amount} unterstützen",
+    "processing": "Wird verarbeitet…",
+    "secureNote": "Sichere Zahlung. Wir sehen niemals deine UPI-PIN oder Kartendaten.",
+    "cancelled": "Zahlung abgebrochen. Dir wurde nichts berechnet.",
+    "upiTitle": "Mit jeder UPI-App bezahlen",
+    "upiOpenApp": "UPI-App öffnen",
+    "upiPaid": "Ich habe bezahlt"
+  },
+  "receipt": {
+    "thankYouTitle": "Danke für den Tofu!",
+    "thankYouBody": "Deine Unterstützung bedeutet viel.",
+    "pendingTitle": "Deine Zahlung wird bestätigt…",
+    "failedTitle": "Zahlung nicht abgeschlossen",
+    "reference": "Transaktionsreferenz",
+    "amount": "Betrag",
+    "print": "Drucken oder als PDF speichern",
+    "statuses": {
+      "pending": "Ausstehend",
+      "successful": "Erfolgreich",
+      "failed": "Fehlgeschlagen",
+      "refunded": "Erstattet"
+    }
+  },
+  "auth": {
+    "loginTitle": "Willkommen zurück",
+    "signupTitle": "Konto erstellen",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "loginButton": "Anmelden",
+    "signupButton": "Konto erstellen",
+    "forgot": "Passwort vergessen?",
+    "google": "Mit Google fortfahren"
+  },
+  "profile": {
+    "about": "Über mich",
+    "recentSupport": "Neueste Unterstützung",
+    "share": "Diese Seite teilen",
+    "translate": "Übersetzen",
+    "showOriginal": "Original anzeigen"
+  },
+  "explore": {
+    "title": "Creator entdecken",
+    "searchPlaceholder": "Nach Name oder Benutzername suchen"
+  },
+  "common": {
+    "loading": "Wird geladen…",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "copy": "Kopieren",
+    "copied": "Kopiert!"
+  },
+  "footer": {
+    "privacy": "Datenschutzerklärung",
+    "terms": "Nutzungsbedingungen",
+    "contact": "Kontakt"
+  },
+  "errors": {
+    "notFoundTitle": "Diesen Tofu konnten wir nicht finden"
+  }
+}

@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Buy Me a Tofu design tokens.
+ * Warm, soft neutrals with a soy-amber primary. All text/background pairs
+ * below meet WCAG 2.2 AA (4.5:1 for body text) in both themes.
+ */
+:root {
+  --background: #fffaf3;
+  --foreground: #2a2018;
+  --card: #ffffff;
+  --card-foreground: #2a2018;
+  --muted: #f5ede2;
+  --muted-foreground: #6b5a4a;
+  --border: #eadfd0;
+  --input: #dccdb9;
+  --primary: #a8520a;
+  --primary-foreground: #ffffff;
+  --primary-soft: #fde9cf;
+  --secondary: #f3e6d4;
+  --secondary-foreground: #3a2c20;
+  --accent: #3f7d4e;
+  --accent-foreground: #ffffff;
+  --success: #2f6b3d;
+  --success-soft: #e3f2e5;
+  --warning: #8a5a00;
+  --warning-soft: #fff1d1;
+  --danger: #b42318;
+  --danger-soft: #fde7e5;
+  --ring: #c96a12;
+  --radius: 1rem;
+  color-scheme: light;
+}
+
+.dark {
+  --background: #16120e;
+  --foreground: #f4ece3;
+  --card: #201a15;
+  --card-foreground: #f4ece3;
+  --muted: #2a231d;
+  --muted-foreground: #bfae9c;
+  --border: #3a3028;
+  --input: #4a3e33;
+  --primary: #f2b25c;
+  --primary-foreground: #241a10;
+  --primary-soft: #3d2c18;
+  --secondary: #2d251e;
+  --secondary-foreground: #f4ece3;
+  --accent: #7cc48e;
+  --accent-foreground: #10210f;
+  --success: #86d39a;
+  --success-soft: #1c2f20;
+  --warning: #f3c76b;
+  --warning-soft: #352a12;
+  --danger: #ff8a80;
+  --danger-soft: #3a1c1a;
+  --ring: #f2b25c;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-ring: var(--ring);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-md: calc(var(--radius) - 4px);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans",
+    "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans Tamil", "Noto Sans Telugu",
+    "Noto Sans Gujarati", "Noto Sans Kannada", "Noto Sans Malayalam", "Noto Sans Gurmukhi",
+    "Noto Nastaliq Urdu", "Noto Sans Arabic", "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+  }
+  :focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: var(--primary-soft);
+  }
+}
+
+@keyframes tofu-wobble {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-4deg); }
+  75% { transform: rotate(4deg); }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-wobble:hover { animation: tofu-wobble 0.5s ease-in-out; }
+.animate-fade-up { animation: fade-up 0.35s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  header, footer, .no-print { display: none !important; }
+  body { background: #fff; color: #000; }
+}
