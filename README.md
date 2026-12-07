@@ -38,7 +38,7 @@ Next.js 16 (App Router), TypeScript, Tailwind CSS v4, shadcn-style components, L
 You need Node.js 20.9+ and a free [Supabase](https://supabase.com) project.
 
 ```bash
-git clone https://github.com/abhinavspambox/buy-me-a-tofu.git
+git clone https://github.com/abhinav-tarkar/buy-me-a-tofu.git
 cd buy-me-a-tofu
 npm install
 cp .env.example .env.local        # then fill it in (see below)

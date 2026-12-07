@@ -10,7 +10,7 @@ You can run a fully independent instance, for your community, college or organis
 - Cloudflare free plan in front (optional but recommended)
 
 ```bash
-git clone https://github.com/abhinavspambox/buy-me-a-tofu.git && cd buy-me-a-tofu
+git clone https://github.com/abhinav-tarkar/buy-me-a-tofu.git && cd buy-me-a-tofu
 cp .env.example .env.production   # fill in
 docker build -t tofu --build-arg NEXT_PUBLIC_SITE_URL=https://tofu.example.org \
   --build-arg NEXT_PUBLIC_SUPABASE_URL=https://xxxx.supabase.co \

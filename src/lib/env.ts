@@ -11,7 +11,7 @@ const publicSchema = z.object({
   NEXT_PUBLIC_SUPABASE_URL: z.string().url(),
   NEXT_PUBLIC_SUPABASE_ANON_KEY: z.string().min(20),
   NEXT_PUBLIC_GOOGLE_AUTH_ENABLED: z.enum(["true", "false"]).default("false"),
-  NEXT_PUBLIC_GITHUB_URL: z.string().url().default("https://github.com/abhinavspambox/buy-me-a-tofu"),
+  NEXT_PUBLIC_GITHUB_URL: z.string().url().default("https://github.com/abhinav-tarkar/buy-me-a-tofu"),
   NEXT_PUBLIC_CONTACT_EMAIL: z.string().email().default("hello@example.com"),
 });
 
@@ -74,7 +74,7 @@ export function serverEnv(): ServerEnv {
 
 /** Non-throwing values safe to use while rendering static chrome. */
 export const siteUrl = () => (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "");
-export const githubUrl = () => process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/abhinavspambox/buy-me-a-tofu";
+export const githubUrl = () => process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/abhinav-tarkar/buy-me-a-tofu";
 export const contactEmail = () => process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@example.com";
 export const googleAuthEnabled = () => process.env.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED === "true";
 export const translationApiEnabled = () => Boolean(process.env.LIBRETRANSLATE_URL);
