@@ -4,6 +4,7 @@ import { createClient } from "@/lib/supabase/server";
 import { errorJson } from "@/lib/http";
 import { rateLimit } from "@/lib/security/rate-limit";
 import { csvRow } from "@/lib/security/csv";
+import { contributionStatusSchema } from "@/lib/validation";
 import type { Contribution } from "@/lib/types";
 
 const MAX_ROWS = 10_000;
@@ -17,7 +18,10 @@ export async function GET(request: Request) {
   if (!(await rateLimit("export", user.id))) return errorJson("rate_limited", 429);
 
   const url = new URL(request.url);
-  const status = url.searchParams.get("status");
+  const rawStatus = url.searchParams.get("status");
+  const parsedStatus = contributionStatusSchema.nullable().safeParse(rawStatus === "" || rawStatus === "all" ? null : rawStatus);
+  if (!parsedStatus.success) return errorJson("invalid_input", 422);
+  const status = parsedStatus.data;
   const supabase = await createClient();
 
   let csv = csvRow(["reference", "created_at", "paid_at", "status", "method", "verification", "amount_inr", "supporter", "message", "gateway_payment_id", "upi_utr"]);
@@ -28,7 +32,7 @@ export async function GET(request: Request) {
       .eq("creator_id", user.id)
       .order("created_at", { ascending: false })
       .range(from, from + PAGE - 1);
-    if (status && ["pending", "successful", "failed", "refunded"].includes(status)) q = q.eq("status", status);
+    if (status) q = q.eq("status", status);
     const { data, error } = await q.returns<Contribution[]>();
     if (error) return errorJson("server_error", 500);
     for (const c of data ?? []) {

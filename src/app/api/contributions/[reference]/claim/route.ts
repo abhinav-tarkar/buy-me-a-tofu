@@ -1,6 +1,6 @@
 import { isValidReference } from "@/lib/reference";
 import { claimUpiSchema } from "@/lib/validation";
-import { errorJson, json, readJson, rejectCrossOrigin, requestIpHash } from "@/lib/http";
+import { errorJson, json, PayloadTooLargeError, readJson, rejectCrossOrigin, requestIpHash } from "@/lib/http";
 import { rateLimit } from "@/lib/security/rate-limit";
 import { claimUpiPayment, PaymentFlowError } from "@/lib/payments/service";
 import { logger } from "@/lib/logger";
@@ -17,7 +17,8 @@ export async function POST(request: Request, { params }: { params: Promise<{ ref
   let body: unknown;
   try {
     body = await readJson(request, 2048);
-  } catch {
+  } catch (error) {
+    if (error instanceof PayloadTooLargeError) return errorJson("payload_too_large", 413);
     return errorJson("invalid_json", 400);
   }
   const parsed = claimUpiSchema.safeParse(body);

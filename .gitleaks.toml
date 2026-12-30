@@ -1,0 +1,39 @@
+title = "Secret scan settings"
+# Paths are skipped only where the content is generated, third-party, sample or test data.
+# Never add source code here, least of all src/secret.js: a real key there must fail the build.
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Vendored, compiled, sample and test files"
+paths = [
+  '''(^|/)vendor/''',
+  '''(^|/)_next/''',
+  '''(^|/)docs/screenshots/''',
+  '''(^|/)shots/''',
+  '''(^|/)samples/''',
+  '''(^|/)datapath/data/.*\.csv$''',
+  '''(^|/)activation-lab/[^/]+\.csv$''',
+  '''(^|/)activation-lab/results\.json$''',
+  '''(^|/)complaint-radar/data\.csv$''',
+  '''(^|/)card-pulse/[^/]+\.csv$''',
+  '''(^|/)test/[^/]+\.test\.js$''',
+  '''(^|/)test/e2e\.py$''',
+  '''(^|/)scripts/seed\.js$''',
+  '''(^|/)app/tests/[^/]+\.mjs$''',
+  '''(^|/)\.env\.example$''',
+]
+
+[[allowlists]]
+description = "Mock keys used in docs, tests and CI placeholders"
+regexTarget = "match"
+regexes = [
+  '''ci-placeholder-[a-z-]+0+''',
+  '''MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=''',
+  '''4b3f8a3e-2b8d-4a50-9c1e-6a5d3c2b1a00''',
+  '''service-role-key-for-tests''',
+  '''test-salt-test-salt''',
+  '''0123456789abcdef0123456789abcdef''',
+  '''1b4e28ba-2fa1-11d2-883f-0016d3cca427''',
+]

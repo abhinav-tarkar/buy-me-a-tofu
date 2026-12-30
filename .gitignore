@@ -50,3 +50,11 @@ next-env.d.ts
 # opennext / cloudflare
 /.open-next/
 /.wrangler/
+
+# database exports and uploads
+*.dump
+*.sql.gz
+*.sqlite
+/backups/
+/uploads/
+*.key

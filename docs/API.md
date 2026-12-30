@@ -1,6 +1,6 @@
 # HTTP API
 
-All endpoints are JSON over HTTPS and return `Cache-Control: no-store`. State-changing endpoints called from the browser require a same-origin `Origin` header (CSRF protection). Errors look like `{ "error": "<code>" }`.
+All endpoints are JSON over HTTPS and return `Cache-Control: no-store`. State-changing endpoints called from the browser require a same-origin `Origin` header (CSRF protection). Errors look like `{ "error": "<code>" }`. Bodies are strict: an unexpected field returns `422 invalid_input`, and an oversized body returns `413 payload_too_large`.
 
 Most account actions (login, signup, profile and payment settings, admin) are **Server Actions**, not public REST endpoints. They are protected by Next.js's built-in Origin check plus the same authorization helpers.
 

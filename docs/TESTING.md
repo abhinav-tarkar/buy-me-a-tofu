@@ -13,7 +13,7 @@
 
 Results from the initial build (6 Dec 2026):
 
-- 105 unit tests passing
+- 105 unit tests passing (122 after the December 2026 hardening)
 - all SQL tests passing on Postgres 16
 - 64 E2E tests passing (Chrome, desktop + Pixel 7 profile)
 - 0 axe violations on the tested pages in both themes

@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { handleRazorpayWebhook } from "@/lib/payments/service";
+import { PayloadTooLargeError, readTextLimited } from "@/lib/http";
 import { logger } from "@/lib/logger";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -13,8 +14,12 @@ export async function POST(request: Request, { params }: { params: Promise<{ tok
   const { token } = await params;
   if (!UUID.test(token)) return new NextResponse(null, { status: 404 });
 
-  const rawBody = await request.text();
-  if (rawBody.length > MAX_BODY) return new NextResponse(null, { status: 413 });
+  let rawBody: string;
+  try {
+    rawBody = await readTextLimited(request, MAX_BODY);
+  } catch (error) {
+    return new NextResponse(null, { status: error instanceof PayloadTooLargeError ? 413 : 400 });
+  }
 
   try {
     const outcome = await handleRazorpayWebhook({

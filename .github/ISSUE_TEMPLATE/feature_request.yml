@@ -4,7 +4,7 @@ labels: [enhancement]
 body:
   - type: textarea
     id: problem
-    attributes: { label: What problem would this solve?, description: Who is it for (creators, supporters, admins, self-hosters)? }
+    attributes: { label: "What problem would this solve?", description: "Who is it for (creators, supporters, admins, self-hosters)?" }
     validations: { required: true }
   - type: textarea
     id: solution

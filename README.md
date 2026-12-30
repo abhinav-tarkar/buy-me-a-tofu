@@ -75,7 +75,7 @@ What's covered and what still needs a manual run against real services: [docs/TE
 - [Architecture](docs/ARCHITECTURE.md): components, payment flow, caching, observability
 - [API](docs/API.md): HTTP endpoints
 - [Payments](docs/PAYMENTS.md): Razorpay and direct UPI setup, fees, verification model
-- [Deployment](docs/DEPLOYMENT.md) and [Self-hosting](docs/SELF_HOSTING.md)
+- [Deployment](docs/DEPLOYMENT.md) and [Self-hosting](docs/SELF_HOSTING.md), including Docker Compose and free database backups
 - [Security threat model](docs/THREAT_MODEL.md) and [SECURITY.md](SECURITY.md)
 - [Load-testing plan](docs/LOAD_TESTING.md)
 - [Translations](docs/I18N.md)
@@ -99,6 +99,10 @@ supabase/tests/        SQL tests (run on plain Postgres)
 tests/                 unit/ (Vitest) and e2e/ (Playwright)
 load-tests/            k6 scripts
 ```
+
+## Support the project
+
+It is free, with no paid plan. If it helps you, star the repository, report a problem or tell someone who could use it.
 
 ## License
 
