@@ -6,7 +6,7 @@ Buy Me a Tofu is a free, open-source, India-first way for creators, developers, 
 
 - **No platform fee.** Money goes straight to each creator's own Razorpay account or UPI ID. The platform never holds funds.
 - **Verified payments.** A payment is marked successful only after the server checks the gateway's signature **and** re-fetches the payment from the gateway API. Signed webhooks then finish the job.
-- **18 languages.** The site follows the visitor's browser language. Translations cover Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam, Punjabi and Urdu (RTL), plus Spanish, French, German, Portuguese, Arabic, Chinese and Japanese.
+- **English today, 17 more languages in progress.** Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam, Punjabi, Urdu, Spanish, French, German, Portuguese, Arabic, Chinese and Japanese have the main strings (69 of 367, about 19%). Each is switched on only when it is complete, so nobody meets a half-English payment page.
 - **Light, dark and system themes.** The saved theme is applied before the page paints, so there's no flash of the wrong theme. Both themes meet WCAG 2.2 AA contrast.
 - **Cheap to run.** It can start on free tiers (Supabase plus a free Node/edge host) and scale up on the same code.
 
@@ -25,7 +25,7 @@ Buy Me a Tofu is a free, open-source, India-first way for creators, developers, 
 | Auth | Email + password with verification, login/logout, forgot/reset password, optional Google sign-in, roles (supporter / creator / admin), suspension |
 | Creator dashboard | Totals, supporters, this month, 12-month chart (SVG, no chart library), recent and full history with filters and pagination, CSV export, profile editor, payment setup, confirm direct-UPI payments |
 | Admin dashboard | Platform stats, system health, user search + suspend/unsuspend (revokes sessions), contribution monitoring incl. refunds, abuse reports, audit log |
-| i18n | `next-intl`, browser-locale detection, saved manual choice, English fallback for every missing string, RTL. Optional translation of bios/messages that never overwrites the original |
+| i18n | `next-intl`, browser-locale detection, saved manual choice and RTL support. A language is offered only when fully translated, and a test enforces it. Optional translation of bios/messages that never overwrites the original |
 | Accessibility | Semantic HTML, skip link, labelled forms, live regions, keyboard-friendly disclosure menus, `prefers-reduced-motion`, axe checks in CI |
 | Security | Strict nonce-based CSP, HSTS, frame/sniff protections, RLS on every table, column-level privileges, AES-256-GCM for gateway secrets, DB-backed rate limiting, CSRF origin checks, audit logs, CodeQL + npm audit + Dependabot |
 

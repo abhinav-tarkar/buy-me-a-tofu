@@ -66,24 +66,15 @@ test.describe("theme", () => {
 });
 
 test.describe("language", () => {
-  test("detects the browser language", async ({ browser }) => {
+  test("a language that is not finished is shown in English, with no switcher", async ({ browser }) => {
     const ctx = await browser.newContext({ locale: "ta-IN", extraHTTPHeaders: { "Accept-Language": "ta-IN,ta;q=0.9" } });
+    await ctx.addCookies([{ name: "NEXT_LOCALE", value: "ur", url: "http://localhost:3100" }]);
     const page = await ctx.newPage();
     await page.goto("/");
-    await expect(page.locator("html")).toHaveAttribute("lang", "ta");
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("நாம் ஒருவருக்கொருவர் ஆதரவளிக்கும்போது நல்லவை நடக்கின்றன.");
+    await expect(page.locator("html")).toHaveAttribute("lang", "en");
+    await expect(page.locator("html")).not.toHaveAttribute("dir", "rtl");
+    await expect(page.getByTestId("language-switcher")).toHaveCount(0);
     await ctx.close();
-  });
-
-  test("manual switch to Urdu sets RTL and persists", async ({ page }) => {
-    await page.goto("/");
-    const switcher = page.getByTestId("language-switcher").filter({ visible: true });
-    if ((await switcher.count()) === 0) await page.getByLabel("Menu").click();
-    await switcher.first().selectOption("ur");
-    await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
-    await expect(page.locator("html")).toHaveAttribute("lang", "ur");
-    await page.goto("/explore");
-    await expect(page.locator("html")).toHaveAttribute("lang", "ur");
   });
 });
 

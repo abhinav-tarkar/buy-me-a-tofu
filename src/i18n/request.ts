@@ -1,6 +1,6 @@
 import { getRequestConfig } from "next-intl/server";
 import { cookies, headers } from "next/headers";
-import { defaultLocale, isLocale, LOCALE_COOKIE, negotiateLocale, type Locale } from "./config";
+import { defaultLocale, isOfferedLocale, LOCALE_COOKIE, negotiateLocale, type Locale } from "./config";
 import en from "@/messages/en.json";
 
 type Messages = Record<string, unknown>;
@@ -19,14 +19,14 @@ function deepMerge(base: Messages, override: Messages): Messages {
 
 export async function resolveLocale(): Promise<Locale> {
   const cookieLocale = (await cookies()).get(LOCALE_COOKIE)?.value;
-  if (isLocale(cookieLocale)) return cookieLocale;
+  if (isOfferedLocale(cookieLocale)) return cookieLocale;
   return negotiateLocale((await headers()).get("accept-language"));
 }
 
 /**
  * Locale comes from the user's saved choice (cookie) or their browser's
- * Accept-Language header. Missing keys in a translation fall back to English,
- * so a partially translated language never breaks the UI.
+ * Accept-Language header. Only complete languages are offered (see offeredLocales).
+ * A key added to en.json later still falls back to English until it is translated.
  */
 export default getRequestConfig(async () => {
   const locale = await resolveLocale();
