@@ -6,3 +6,11 @@ node_modules
 test-results
 playwright-report
 coverage
+
+*.dump
+backups
+uploads
+.github
+tests
+load-tests
+docs

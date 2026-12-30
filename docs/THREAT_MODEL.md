@@ -42,7 +42,7 @@ Browser ↔ app (HTTPS, untrusted input) · app ↔ Supabase (service role = ful
 | I4 | Receipt enumeration | References have ~59 bits of entropy; receipts show no supporter identity; `noindex`; status endpoint rate-limited | Low |
 | I5 | Account enumeration | Generic login errors; signup and reset show the same message for existing and new emails | Low |
 | I6 | Secrets in logs | Logger redacts keys matching secret/token/password/key/signature/otp/pin | Low |
-| D1 | Request floods | DB-backed rate limits on all write and expensive endpoints; recommend Cloudflare in front | Medium: limiter fails **open** on DB errors (availability over strictness); at very high scale move to an edge limiter |
+| D1 | Request floods | DB-backed rate limits on all write and expensive endpoints; recommend Cloudflare in front | Low to medium: on DB errors each server falls back to its own counter with the same limits, so several servers allow several times the limit; at very high scale move to an edge limiter |
 | D2 | Oversized payloads | JSON body caps (2–16 KB, webhooks 256 KB); field length limits in zod and DB | Low |
 | D3 | Expensive search | Search input reduced to letters/digits/space/`-_`, trigram indexes, pagination capped, 60 s cache | Low |
 | E1 | CSRF | Server Actions' built-in Origin check; Origin/`Sec-Fetch-Site` check on JSON routes; SameSite=Lax cookies; POST-only sign-out | Low |

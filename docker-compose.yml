@@ -1,0 +1,25 @@
+# Free self-hosting: runs the app. The database and sign-in come from Supabase, either its hosted free plan or your own
+# copy started with the Supabase CLI. See docs/SELF_HOSTING.md.
+#   cp .env.example .env.production   # fill in
+#   docker compose --env-file .env.production up -d --build
+services:
+  app:
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+        NEXT_PUBLIC_SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL:-}
+        NEXT_PUBLIC_SUPABASE_ANON_KEY: ${NEXT_PUBLIC_SUPABASE_ANON_KEY:-}
+        NEXT_PUBLIC_GOOGLE_AUTH_ENABLED: ${NEXT_PUBLIC_GOOGLE_AUTH_ENABLED:-false}
+        NEXT_PUBLIC_GITHUB_URL: ${NEXT_PUBLIC_GITHUB_URL:-https://github.com/abhinav-tarkar/buy-me-a-tofu}
+        NEXT_PUBLIC_CONTACT_EMAIL: ${NEXT_PUBLIC_CONTACT_EMAIL:-hello@example.com}
+    restart: unless-stopped
+    # Private to this machine. Put Caddy, nginx or Cloudflare Tunnel in front for HTTPS.
+    ports: ["127.0.0.1:3000:3000"]
+    env_file:
+      - path: .env.production
+        required: false
+    # Lets the container reach a Supabase copy running on this machine.
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]

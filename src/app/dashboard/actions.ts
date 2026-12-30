@@ -154,10 +154,11 @@ export async function saveUpiAction(_prev: FormState, formData: FormData): Promi
   return { status: "ok" };
 }
 
-const confirmSchema = z.object({ id: z.string().uuid(), received: z.enum(["yes", "no"]) });
+const confirmSchema = z.strictObject({ id: z.string().uuid(), received: z.enum(["yes", "no"]) });
 
 export async function confirmUpiAction(formData: FormData): Promise<void> {
   const user = await requireCreator();
+  if (!(await rateLimit("profileUpdate", user.id))) return;
   const parsed = confirmSchema.safeParse({ id: formData.get("id"), received: formData.get("received") });
   if (!parsed.success) return;
   try {

@@ -25,9 +25,31 @@ export async function requestIpHash(request: Request): Promise<{ ip: string; ipH
 
 /** Parse a JSON body with a hard size cap (defence against huge payloads). */
 export async function readJson(request: Request, maxBytes = 16_384): Promise<unknown> {
-  const len = Number(request.headers.get("content-length") ?? "0");
-  if (len > maxBytes) throw new Error("payload_too_large");
-  const text = await request.text();
-  if (text.length > maxBytes) throw new Error("payload_too_large");
-  return JSON.parse(text);
+  return JSON.parse(await readTextLimited(request, maxBytes));
+}
+
+export class PayloadTooLargeError extends Error {
+  constructor() {
+    super("payload_too_large");
+  }
+}
+
+/** Reads a body as UTF-8 and stops at the limit, so an oversized or endless upload is never held in memory. */
+export async function readTextLimited(request: Request, maxBytes: number): Promise<string> {
+  if (Number(request.headers.get("content-length") ?? "0") > maxBytes) throw new PayloadTooLargeError();
+  if (!request.body) return "";
+  const reader = request.body.getReader();
+  const chunks: Uint8Array[] = [];
+  let size = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    if (size > maxBytes) {
+      await reader.cancel().catch(() => undefined);
+      throw new PayloadTooLargeError();
+    }
+    chunks.push(value);
+  }
+  return Buffer.concat(chunks).toString("utf8");
 }

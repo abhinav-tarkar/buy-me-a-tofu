@@ -1,9 +1,10 @@
 import { z } from "zod";
 import { MAX_AMOUNT_PAISE, MIN_AMOUNT_PAISE } from "@/lib/money";
 import { REFERENCE_PATTERN } from "@/lib/reference";
+import { isLocale } from "@/i18n/config";
 
 /** Strip control characters (except newlines in multi-line fields) and trim. */
-const cleanText = (max: number, multiline = false) =>
+export const cleanText = (max: number, multiline = false) =>
   z
     .string()
     .transform((s) => s.replace(multiline ? /[\u0000-\u0009\u000B\u000C\u000E-\u001F\u007F]/g : /[\u0000-\u001F\u007F]/g, "").trim())
@@ -21,7 +22,8 @@ export const passwordSchema = z.string().min(10).max(72);
 
 export const amountPaiseSchema = z.number().int().min(MIN_AMOUNT_PAISE).max(MAX_AMOUNT_PAISE);
 
-export const createContributionSchema = z.object({
+// Request bodies are strict: an unexpected field is a mistake or a probe, never something to ignore.
+export const createContributionSchema = z.strictObject({
   username: usernameSchema,
   amountPaise: amountPaiseSchema,
   supporterName: cleanText(60).default(""),
@@ -38,7 +40,7 @@ export const verifyRazorpaySchema = z.object({
   razorpay_signature: z.string().regex(/^[a-f0-9]{64}$/),
 });
 
-export const claimUpiSchema = z.object({
+export const claimUpiSchema = z.strictObject({
   utr: z
     .string()
     .trim()
@@ -97,7 +99,18 @@ export const reportSchema = z.object({
   details: cleanText(1000, true).default(""),
 });
 
-export const translateSchema = z.object({
-  text: z.string().min(1).max(2000),
-  target: z.string().regex(/^[a-z]{2}$/),
+export const translateSchema = z.strictObject({
+  text: cleanText(2000, true).pipe(z.string().min(1)),
+  target: z.string().refine(isLocale, "Unsupported language"),
 });
+
+export const displayNameSchema = cleanText(60);
+export const contributionStatusSchema = z.enum(["pending", "successful", "failed", "refunded"]);
+
+/** Admin actions: every field is checked, and free text is cleaned before it reaches the audit log. */
+export const suspendSchema = z.strictObject({
+  userId: z.string().uuid(),
+  suspend: z.enum(["true", "false"]),
+  reason: cleanText(200).default(""),
+});
+export const resolveReportSchema = z.strictObject({ id: z.string().uuid(), status: z.enum(["resolved", "dismissed"]) });

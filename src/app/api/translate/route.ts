@@ -1,6 +1,6 @@
 import { unstable_cache } from "next/cache";
 import { translateSchema } from "@/lib/validation";
-import { errorJson, json, readJson, rejectCrossOrigin, requestIpHash } from "@/lib/http";
+import { errorJson, json, PayloadTooLargeError, readJson, rejectCrossOrigin, requestIpHash } from "@/lib/http";
 import { rateLimit } from "@/lib/security/rate-limit";
 import { serverEnv } from "@/lib/env";
 import { sha256Hex } from "@/lib/security/crypto";
@@ -37,7 +37,8 @@ export async function POST(request: Request) {
   let body: unknown;
   try {
     body = await readJson(request, 8192);
-  } catch {
+  } catch (error) {
+    if (error instanceof PayloadTooLargeError) return errorJson("payload_too_large", 413);
     return errorJson("invalid_json", 400);
   }
   const parsed = translateSchema.safeParse(body);

@@ -8,5 +8,5 @@ body:
     validations: { required: true }
   - type: textarea
     id: details
-    attributes: { label: Which strings, and the corrected text? }
+    attributes: { label: "Which strings, and the corrected text?" }
     validations: { required: true }
