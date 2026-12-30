@@ -1,5 +1,7 @@
 # 🟨 Buy Me a Tofu
 
+> **Archived.** This project is finished and no longer developed or updated for security. The code stays here to read and reuse. It was never launched. My current work is at [abhinav-tarkar.github.io](https://abhinav-tarkar.github.io/).
+
 **A little tofu, a lot of support!**
 
 Buy Me a Tofu is a free, open-source, India-first way for creators, developers, artists, students and writers to receive support from anyone in the world. Supporters can pay with UPI (Google Pay, PhonePe, Paytm and others), cards or netbanking without making an account.
