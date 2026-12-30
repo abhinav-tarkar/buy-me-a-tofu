@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
-import { ArrowRight, BadgeCheck, BarChart3, Code2, GitFork, Languages, MoonStar, Smartphone } from "lucide-react";
+import { ArrowRight, BadgeCheck, BarChart3, Code2, GitFork, ReceiptText, MoonStar, Smartphone } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { TofuMark } from "@/components/logo";
 import { githubUrl } from "@/lib/env";
@@ -16,7 +16,7 @@ export default async function HomePage() {
   const features = [
     { Icon: Smartphone, title: t("f1Title"), body: t("f1Body") },
     { Icon: BadgeCheck, title: t("f2Title"), body: t("f2Body") },
-    { Icon: Languages, title: t("f3Title"), body: t("f3Body") },
+    { Icon: ReceiptText, title: t("f3Title"), body: t("f3Body") },
     { Icon: MoonStar, title: t("f4Title"), body: t("f4Body") },
     { Icon: BarChart3, title: t("f5Title"), body: t("f5Body") },
     { Icon: Code2, title: t("f6Title"), body: t("f6Body") },

@@ -1,11 +1,13 @@
 "use client";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Languages } from "lucide-react";
 
+const never = () => () => {};
+
 /**
  * Shows user-generated text exactly as written. Visitors can optionally
- * translate it into their language; the original is never overwritten.
+ * translate it into their browser's language; the original is never overwritten.
  * Uses the site's LibreTranslate endpoint if configured, otherwise opens
  * Google Translate in a new tab (no API key or cost).
  */
@@ -20,12 +22,13 @@ export function TranslatableText({
 }) {
   const t = useTranslations("profile");
   const locale = useLocale();
+  const browserLocale = useSyncExternalStore(never, () => navigator.language || locale, () => locale);
   const [translated, setTranslated] = useState<string | null>(null);
   const [showing, setShowing] = useState<"original" | "translated">("original");
   const [state, setState] = useState<"idle" | "loading" | "error">("idle");
 
   if (!text) return null;
-  const target = locale.split("-")[0]!;
+  const target = browserLocale.split("-")[0]!.toLowerCase();
   const fallbackUrl = `https://translate.google.com/?sl=auto&tl=${encodeURIComponent(target)}&text=${encodeURIComponent(text.slice(0, 1500))}&op=translate`;
 
   async function onTranslate() {

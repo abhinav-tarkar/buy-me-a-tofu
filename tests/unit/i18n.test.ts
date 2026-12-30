@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { isLocale, locales, negotiateLocale, rtlLocales } from "@/i18n/config";
+import { isLocale, isOfferedLocale, locales, negotiateLocale, offeredLocales, rtlLocales } from "@/i18n/config";
 
 const dir = path.resolve(__dirname, "../../src/messages");
 const load = (l: string) => JSON.parse(readFileSync(path.join(dir, `${l}.json`), "utf8")) as Record<string, unknown>;
@@ -28,7 +28,12 @@ describe("locale negotiation", () => {
     [null, "en"],
     ["*", "en"],
     ["zh-CN", "zh"],
-  ])("%s -> %s", (header, expected) => expect(negotiateLocale(header)).toBe(expected));
+  ])("%s -> %s", (header, expected) => expect(negotiateLocale(header, locales)).toBe(expected));
+
+  it("falls back to English for a language that is not offered yet", () => {
+    for (const l of locales) expect(negotiateLocale(`${l}-IN,${l};q=0.9`)).toBe(isOfferedLocale(l) ? l : "en");
+    expect(isOfferedLocale("xx")).toBe(false);
+  });
 
   it("marks Urdu and Arabic as RTL", () => {
     expect(rtlLocales.has("ur")).toBe(true);
@@ -53,6 +58,14 @@ describe("translation files", () => {
       expect(placeholders(value), `${l}:${key}`).toEqual(placeholders(en[key]!));
       expect(value.trim().length).toBeGreaterThan(0);
     }
+  });
+
+  it("offers exactly the languages that are completely translated", () => {
+    const complete = locales.filter((l) => {
+      const tr = flatten(load(l));
+      return Object.keys(en).every((key) => key in tr);
+    });
+    expect([...offeredLocales].sort()).toEqual([...complete].sort());
   });
 
   it("covers all Indian languages required by the spec", () => {
